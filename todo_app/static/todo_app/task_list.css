@@ -1,0 +1,103 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f9f9f9;
+}
+ 
+#form-control {
+    max-width: 500px;
+    margin: auto;
+    background-color: #f3efef;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+}
+
+
+ul {
+    list-style-type: none; 
+    padding-left: 0;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    margin-bottom: 10px;
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+}
+
+
+.completed {
+    text-decoration: line-through;
+    color: rgb(123, 17, 17);
+}
+
+
+input[type="checkbox"] {
+    margin-right: 10px;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+
+form.delete_button button {
+    padding: 4px 10px;
+    background-color: transparent;
+    color: rgb(7, 7, 7);
+    border: 1px solid black;
+    
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+form.delete_button button:hover {
+    background-color: rgb(148, 146, 146);
+    color: white;
+    
+    
+}
+
+
+
+#task_list {
+    max-width: 500px;             
+    margin: 20px auto;            
+    background-color: white;      
+    padding: 20px;                
+    border-radius: 8px;            
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);  
+}
+ 
+#task_list input,
+#task_list textarea,
+#task_list select {
+    display: block;             
+    width: 95%;                   
+    margin-bottom: 10px;       
+    padding: 8px;                 
+    font-size: 1rem;               
+    border: 1px solid #ccc;       
+    border-radius: 4px;           
+}
+
+
+#task_list button[type="submit"] {
+    padding: 6px 15px;            
+    background-color: #28a745;    
+    color: white;                 
+    border: none;                 
+    border-radius: 4px;           
+    cursor: pointer;              
+    font-size: 1rem;               
+    transition: background 0.2s;   
+}
+
+
+#task_list button[type="submit"]:hover {
+    background-color: #218838;    /* darker green on hover */
+}
